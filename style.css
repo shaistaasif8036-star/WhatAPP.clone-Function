@@ -1,0 +1,304 @@
+/* WhatsApp Clone - Style CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #d9dbd5;
+    height: 100vh;
+}
+
+/* Main App */
+
+.app-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: #fff;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 35%;
+    min-width: 280px;
+    background: #ffffff;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    background: #008069;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar-header h2 {
+    font-size: 24px;
+}
+
+.sidebar-header button {
+    background: white;
+    color: #008069;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Search Box */
+
+.search-box {
+    padding: 12px;
+    background: #f0f2f5;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+}
+
+/* Contact List */
+
+.chat-list {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.contact:hover {
+    background: #f0f2f5;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    background: #00a884;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+.contact-info {
+    flex: 1;
+    overflow: hidden;
+}
+
+.contact-info h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.contact-info p {
+    font-size: 13px;
+    color: #777;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chat-time {
+    font-size: 11px;
+    color: #888;
+}
+
+/* Main Chat Area */
+
+.chat-area {
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    background: #efeae2;
+}
+
+/* Chat Header */
+
+.chat-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    background: #f0f2f5;
+    border-bottom: 1px solid #ddd;
+}
+
+.chat-header h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.chat-header p {
+    font-size: 12px;
+    color: #008069;
+}
+
+/* Messages Area */
+
+.chat-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.message {
+    max-width: 75%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.message p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.message small {
+    display: block;
+    font-size: 10px;
+    color: #777;
+    text-align: right;
+}
+
+.received {
+    align-self: flex-start;
+    background: white;
+}
+
+.sent {
+    align-self: flex-end;
+    background: #d9fdd3;
+}
+
+/* Message Input */
+
+.message-input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: #f0f2f5;
+}
+
+.message-input-area input {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+.message-input-area button {
+    padding: 13px 22px;
+    background: #008069;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.message-input-area button:hover {
+    background: #006b59;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+
+    .sidebar {
+        width: 35%;
+        min-width: 115px;
+    }
+
+    .chat-area {
+        width: 65%;
+    }
+
+    .sidebar-header {
+        padding: 12px 8px;
+    }
+
+    .sidebar-header h2 {
+        font-size: 16px;
+    }
+
+    .contact {
+        padding: 10px 5px;
+    }
+
+    .avatar {
+        width: 35px;
+        height: 35px;
+        min-width: 35px;
+        font-size: 16px;
+        margin-right: 5px;
+    }
+
+    .contact-info h3 {
+        font-size: 12px;
+    }
+
+    .contact-info p {
+        font-size: 10px;
+    }
+
+    .chat-time {
+        display: none;
+    }
+
+    .chat-header {
+        padding: 10px 5px;
+    }
+
+    .chat-messages {
+        padding: 10px 5px;
+    }
+
+    .message-input-area {
+        padding: 8px 5px;
+        gap: 5px;
+    }
+
+    .message-input-area input {
+        min-width: 0;
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .message-input-area button {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+}
